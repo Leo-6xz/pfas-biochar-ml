@@ -1,0 +1,104 @@
+{
+ "features": [
+  "n_CF",
+  "head_sulfonate",
+  "mw_g_mol",
+  "is_ether",
+  "log_bet",
+  "v_total_cm3_g",
+  "v_micro_cm3_g",
+  "micro_frac",
+  "pore_diam_avg_nm",
+  "frac_pores_lt_2nm",
+  "o_c_molar",
+  "h_c_molar",
+  "on_c_molar",
+  "ash_wt_pct",
+  "N_wt_pct",
+  "ph_pzc",
+  "delta_ph_pzc",
+  "zeta_mV",
+  "ph",
+  "ionic_strength_mM",
+  "divalent_mM",
+  "doc_mg_L",
+  "matrix_natural",
+  "is_mixture",
+  "n_pfas_in_mixture",
+  "temp_C",
+  "log_dose",
+  "contact_time_h",
+  "pyrolysis_temp_C",
+  "activated",
+  "mod_amine_or_quaternary_ammonium",
+  "mod_carbon_nanomaterial_composite",
+  "mod_cationic_polymer",
+  "mod_cationic_surfactant",
+  "mod_chitosan_or_biopolymer",
+  "mod_clay_or_mineral_composite",
+  "mod_metal_oxide_fe",
+  "mod_metal_oxide_la_ce_zr",
+  "mod_metal_oxide_other",
+  "mod_other",
+  "mod_oxidation"
+ ],
+ "blocks": {
+  "pfas_molecular": [
+   "n_CF",
+   "head_sulfonate",
+   "mw_g_mol",
+   "is_ether"
+  ],
+  "porosity": [
+   "log_bet",
+   "v_total_cm3_g",
+   "v_micro_cm3_g",
+   "micro_frac",
+   "pore_diam_avg_nm",
+   "frac_pores_lt_2nm"
+  ],
+  "surface_chemistry": [
+   "o_c_molar",
+   "h_c_molar",
+   "on_c_molar",
+   "ash_wt_pct",
+   "N_wt_pct"
+  ],
+  "surface_charge": [
+   "ph_pzc",
+   "delta_ph_pzc",
+   "zeta_mV"
+  ],
+  "water_chemistry": [
+   "ph",
+   "ionic_strength_mM",
+   "divalent_mM",
+   "doc_mg_L",
+   "matrix_natural",
+   "is_mixture",
+   "n_pfas_in_mixture"
+  ],
+  "process": [
+   "temp_C",
+   "log_dose",
+   "contact_time_h"
+  ],
+  "preparation": [
+   "pyrolysis_temp_C",
+   "activated"
+  ],
+  "modification": [
+   "mod_amine_or_quaternary_ammonium",
+   "mod_carbon_nanomaterial_composite",
+   "mod_cationic_polymer",
+   "mod_cationic_surfactant",
+   "mod_chitosan_or_biopolymer",
+   "mod_clay_or_mineral_composite",
+   "mod_metal_oxide_fe",
+   "mod_metal_oxide_la_ce_zr",
+   "mod_metal_oxide_other",
+   "mod_other",
+   "mod_oxidation"
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Short-chain PFAS on biochar: literature-derived distribution coefficient dataset and interpretable machine-learning analysis",
+  "upload_type": "dataset",
+  "description": "Harmonized dataset of 1,564 solid-water distribution coefficients (log Kd) for 23 PFAS on 440 biochar-based adsorbents from 95 studies, with screening records, extraction scripts, the analysis pipeline (tree ensembles with study-, biochar-, PFAS-, modification- and time-grouped validation; SHAP and ALE interpretation; mixed-effects hypothesis tests) and all outputs reported in the associated manuscript.",
+  "creators": [
+    {"name": "Akindoye, Samson Bamidele", "affiliation": "Chulalongkorn University"},
+    {"name": "Ogar, Emmanuel Ede", "affiliation": "Chulalongkorn University", "orcid": "0000-0002-1550-3546"},
+    {"name": "Agabi, Emmanuel", "affiliation": "Chulalongkorn University"},
+    {"name": "Chandran, Rajendran", "affiliation": "Chulalongkorn University"},
+    {"name": "Prasertcharoensuk, Phuet", "affiliation": "Chulalongkorn University"}
+  ],
+  "keywords": ["PFAS", "short-chain PFAS", "biochar", "adsorption", "distribution coefficient", "machine learning", "systematic review"],
+  "license": "cc-by-4.0",
+  "version": "1.0.0"
+}

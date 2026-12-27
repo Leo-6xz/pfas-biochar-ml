@@ -1,0 +1,225 @@
+{
+ "logkd_Long-chain": {
+  "n": 884,
+  "mean": 3.64,
+  "sd": 1.14,
+  "median": 3.7
+ },
+ "logkd_Short-chain": {
+  "n": 680,
+  "mean": 3.2,
+  "sd": 1.26,
+  "median": 3.38
+ },
+ "coverage_all": {
+  "BET area": 95,
+  "Pyrolysis T": 84,
+  "DOC": 78,
+  "Ca + Mg": 76,
+  "pHpzc": 40,
+  "Micropore vol.": 36,
+  "O/C": 34
+ },
+ "cv": {
+  "random|rf|all": 0.43,
+  "random|rf|short": 0.42,
+  "random|xgb|all": 0.42,
+  "random|xgb|short": 0.41,
+  "random|lgbm|all": 0.39,
+  "random|lgbm|short": 0.39,
+  "random|ridge|all": 0.79,
+  "random|ridge|short": 0.8,
+  "random|dummy|all": 1.28,
+  "random|dummy|short": 1.42,
+  "lopo|rf|all": 0.53,
+  "lopo|rf|short": 0.54,
+  "lopo|xgb|all": 0.5,
+  "lopo|xgb|short": 0.47,
+  "lopo|lgbm|all": 0.48,
+  "lopo|lgbm|short": 0.46,
+  "lopo|ridge|all": 0.73,
+  "lopo|ridge|short": 0.65,
+  "lopo|dummy|all": 1.28,
+  "lopo|dummy|short": 1.43,
+  "lomo|rf|all": 0.62,
+  "lomo|rf|short": 0.55,
+  "lomo|xgb|all": 0.59,
+  "lomo|xgb|short": 0.55,
+  "lomo|lgbm|all": 0.57,
+  "lomo|lgbm|short": 0.53,
+  "lomo|ridge|all": 0.75,
+  "lomo|ridge|short": 0.75,
+  "lomo|dummy|all": 1.14,
+  "lomo|dummy|short": 1.23,
+  "group_study|rf|all": 0.74,
+  "group_study|rf|short": 0.78,
+  "group_study|xgb|all": 0.79,
+  "group_study|xgb|short": 0.8,
+  "group_study|lgbm|all": 0.78,
+  "group_study|lgbm|short": 0.8,
+  "group_study|ridge|all": 0.99,
+  "group_study|ridge|short": 0.99,
+  "group_study|dummy|all": 1.28,
+  "group_study|dummy|short": 1.42,
+  "temporal|rf|all": 0.41,
+  "temporal|rf|short": 0.53,
+  "temporal|xgb|all": 0.52,
+  "temporal|xgb|short": 0.59,
+  "temporal|lgbm|all": 0.41,
+  "temporal|lgbm|short": 0.51,
+  "temporal|ridge|all": 0.83,
+  "temporal|ridge|short": 0.93,
+  "temporal|dummy|all": 0.51,
+  "temporal|dummy|short": 0.75
+ },
+ "block": {
+  "process": {
+   "short": 0.31,
+   "short_sd": 0.195,
+   "long": 0.423,
+   "long_sd": 0.18
+  },
+  "porosity": {
+   "short": 0.149,
+   "short_sd": 0.095,
+   "long": 0.104,
+   "long_sd": 0.038
+  },
+  "water_chemistry": {
+   "short": 0.023,
+   "short_sd": 0.042,
+   "long": 0.039,
+   "long_sd": 0.024
+  },
+  "pfas_molecular": {
+   "short": 0.014,
+   "short_sd": 0.025,
+   "long": 0.013,
+   "long_sd": 0.021
+  },
+  "modification": {
+   "short": 0.012,
+   "short_sd": 0.008,
+   "long": 0.007,
+   "long_sd": 0.007
+  },
+  "preparation": {
+   "short": 0.009,
+   "short_sd": 0.018,
+   "long": 0.014,
+   "long_sd": 0.009
+  },
+  "surface_charge": {
+   "short": 0.006,
+   "short_sd": 0.019,
+   "long": -0.0,
+   "long_sd": 0.008
+  },
+  "surface_chemistry": {
+   "short": 0.003,
+   "short_sd": 0.017,
+   "long": 0.014,
+   "long_sd": 0.02
+  }
+ },
+ "h1_rows": {
+  "rows": 550,
+  "studies": 27,
+  "short_rows": 225,
+  "short_studies": 17
+ },
+ "h1_joint": {
+  "Intercept": {
+   "coef": 2.196,
+   "lo": 1.579,
+   "hi": 2.812,
+   "p": 3.031156586291367e-12
+  },
+  "n_CF": {
+   "coef": 0.076,
+   "lo": 0.016,
+   "hi": 0.137,
+   "p": 0.013784827749590695
+  },
+  "head_sulfonate": {
+   "coef": 0.128,
+   "lo": 0.032,
+   "hi": 0.224,
+   "p": 0.00908712527536528
+  },
+  "is_short": {
+   "coef": -0.347,
+   "lo": -0.785,
+   "hi": 0.091,
+   "p": 0.12090404493364255
+  },
+  "log_bet": {
+   "coef": 0.462,
+   "lo": 0.319,
+   "hi": 0.605,
+   "p": 2.3953442522799415e-10
+  },
+  "is_short:log_bet": {
+   "coef": -0.036,
+   "lo": -0.228,
+   "hi": 0.155,
+   "p": 0.7114363255330837
+  },
+  "v_micro_cm3_g": {
+   "coef": 0.103,
+   "lo": -0.291,
+   "hi": 0.496,
+   "p": 0.6091885511816516
+  },
+  "is_short:v_micro_cm3_g": {
+   "coef": 0.738,
+   "lo": 0.205,
+   "hi": 1.271,
+   "p": 0.006692098120567502
+  },
+  "log_ce_mid": {
+   "coef": -0.496,
+   "lo": -0.544,
+   "hi": -0.447,
+   "p": 3.191259328470362e-88
+  }
+ },
+ "h1_pred_short": {
+  "at_low": 3.12,
+  "at_high": 3.85,
+  "v_low": 0.003,
+  "v_high": 0.874
+ },
+ "h1_pred_long": {
+  "at_low": 3.87,
+  "at_high": 3.96,
+  "v_low": 0.003,
+  "v_high": 0.874
+ },
+ "h1_volume_full": {
+  "coef": 0.683,
+  "lo": 0.308,
+  "hi": 1.058,
+  "p": 0.00035529814976376393
+ },
+ "h1_loso": {
+  "joint": {
+   "min": 0.44,
+   "max": 1.02,
+   "n_p_gt_05": 2,
+   "worst": {
+    "left_out": "B0128",
+    "p": 0.10131735221451708
+   }
+  },
+  "volume": {
+   "min": 0.49,
+   "max": 0.82,
+   "n_p_gt_05": 1,
+   "worst": {
+    "left_out": "B0176",
+    "p": 0.05307967261225295
+   }
+  }
+ }
+}

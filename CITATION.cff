@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "Short-chain PFAS on biochar: literature-derived distribution coefficient dataset and interpretable machine-learning analysis"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Leo-6xz/pfas-biochar-ml"
+keywords: [PFAS, short-chain PFAS, biochar, adsorption, distribution coefficient, machine learning, systematic review]
+authors:
+  - family-names: Akindoye
+    given-names: Samson Bamidele
+    affiliation: "Department of Chemical Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok, Thailand"
+  - family-names: Ogar
+    given-names: Emmanuel Ede
+    orcid: "https://orcid.org/0000-0002-1550-3546"
+    affiliation: "Department of Electrical Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok, Thailand"
+  - family-names: Agabi
+    given-names: Emmanuel
+    affiliation: "Department of Electrical Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok, Thailand"
+  - family-names: Chandran
+    given-names: Rajendran
+    affiliation: "Department of Chemical Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok, Thailand"
+  - family-names: Prasertcharoensuk
+    given-names: Phuet
+    affiliation: "Department of Chemical Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok, Thailand"

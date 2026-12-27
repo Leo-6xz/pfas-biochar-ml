@@ -1,0 +1,103 @@
+study_id,kind,text
+S001,decision,"Langmuir parameters not used: Eq. 1 is written Qe = Qm Ce/(Kd + Ce), so tabulated 'KL' is ambiguous (half-saturation constant vs affinity)."
+S001,decision,Isotherm figure has linear axes with low-Ce points crowded at zero; not digitised. Reported Freundlich parameters used; Ce range ~0.1 mg/L to the max read from Fig. S1.
+S001,inconsistency,"GAC at 100 ug/L: text gives PFBA 18, PFOA 75, PFOS 89 %; Fig. 2b bars show ~9, ~97, ~97 %. Text values entered. RESCA-900 at 100 ug/L: text '80-89 %', bars 85/90/97 %."
+S001,excluded,"Mini-filter (column) and groundwater tests excluded (flow-through, not batch equilibrium). pH series (Fig. 4c) and bisolute series (Fig. S4) need digitisation."
+S001,to_digitise,"Fig. 4c (PFBA removal vs pH 3-12, RESCA-900 and GAC); Fig. S4 (bisolute PFBA/PFOA)."
+S002,decision,Compost (MOW) and charcoal fines (CF) kept as 'other_ref' class; GAC/NGAC as activated_carbon_ref.
+S002,decision,"Kd entered as linear isotherms; Ce back-calculated from C0 (Table S2) and dose 40 g/L, so the extrapolation check uses the actual equilibrium concentration."
+S002,assumption,Ca in Fig. 3 assumed added as CaCl2 (not stated). Natural-Ca DOC and ions from Tables 1/S4.
+S002,caution,Fig. 3 sorption % near 100 % gives very uncertain Kd; such points are censored >99.5 % by the pipeline.
+S002,to_digitise,"Fig. 3C-D (compost, charcoal fines) not extracted; Fig. 2 isotherm points if needed."
+S003,excluded,Walnut-shell PFNA dose series duplicates the pine PFNA series in the SI; not entered.
+S003,inconsistency,"Same 600 C biochars give very different PFBS removal at 1 g/L in the 6-PFAS dose series (pine 0.9 %) and the 3-PFAS 24-biochar screen (pine 71 %). Dose series are non-monotonic (e.g. pine PFBA 57 % at 0.05 g/L, 0 % at 0.1-3 g/L). Treat S003 as lower quality; candidate for the quality-filter sensitivity analysis."
+S003,to_digitise,"Fig. 2 Langmuir isotherms (PFOA, PFOS, PFBS; 4 biochars) - Table S2 gives KL only, no qmax; Fig. 3/4 wastewater-matrix removals (5 PFAS) - wastewater composition in Table S3."
+S003,excluded,Regeneration experiments (thermal reactivation) excluded.
+S004,caution,"Main text (Langmuir parameters, BET and doses) not accessible to the authors."
+S005,eligibility,"Recirculating column at equilibrium is closer to batch than flow-through; kept, but flag the design as a covariate. Dose (g/L) cannot be computed - volume of the loop not given."
+S005,inconsistency,"Functionalised material: Sec. 3.1 says PW-A2 was functionalised, Sec. 3.3 says PW-A1."
+S005,to_digitise,"Figs 2-4 and 6 (isotherm points, Ce 0-5000 ug/L). Hill parameters are not converted to Kd by the pipeline; digitised points would be."
+S006,no_fit,SSBC2 PFPeA: isotherm not significant (p > 0.05); no parameters reported.
+S006,no_fit,WCBC PFPeA: isotherm not significant (p > 0.05); no parameters reported.
+S006,no_fit,WCBC PFHxA: isotherm not significant (p > 0.05); no parameters reported.
+S006,excluded,"Biochar-soil attenuation experiments (BC-S-PFOA, BC-S-mix) excluded - soil system."
+S006,pending,"BC-mix log Kd* (Table 3, cocktail at highest concentration) not entered: spike concentrations (true Table S6) missing from the SI file - the SI table labelled S6 is elemental composition."
+S006,to_digitise,"Fig. 1 isotherm points (log-log, 9-10 per isotherm) would allow refitting."
+S007,excluded,PFOS kinetic Qe = 25.0 +/- 0 ug/g with k2 ~1e11 for both biochars (= 50 % of the 5 ug/L spike) could not be interpreted as equilibrium uptake; not entered. PFBA absent from Table 1.
+S007,excluded,"Commercial biochar in Fig. 3 removed >99 % PFOS at all salt levels -> censored, not entered."
+S007,pending,"PFOS isotherms (Fig. 2, 10-4000 ug/L): Langmuir Qm 42.3 / 4.97 mg/g and Freundlich n 1.59 / 2.18 given in text but KF and KL are not; digitise Fig. 2."
+S007,caution,"Artificial groundwater changes Ca/Mg, carbonate, sulfate and HA together - confounded for H3."
+S0012,excluded,FOSA points not entered (neutral sulfonamide; not in the PFAS descriptor table).
+S0012,scope,Only enters models with --scope all (widened-scope sensitivity analysis).
+S0018,column_list,Candidate for a sensitivity analysis treating column-derived Kd as equilibrium Kd.
+S004,update,"S004 identified via S0013 SI ref. [14]: Zhang D, He Q, Wang M, et al., Environ. Technol. 2021, 42(12), 1798-1809 (online 2019; DOI 10.1080/09593330.2019.1680744 per S0014 Table 2ES)."
+B001,inconsistency,"Fig. S2 caption says '1 ug/L PFOA or PFBA'; methods and Table 2 say 1 mg/L. Kd values in Table 2 match 1 mg/L at 0.33 g/L, so 1 mg/L was entered."
+B001,excluded,Leopold anthracite (screened only in pilot) and 18-month pilot columns (9 PFAA) excluded - flow-through.
+B007,inconsistency,"Text gives SSA of R as 1139.91 m2/g, Table 1 as 1133.91 m2/g (table value entered). HA = 0 removals (Fig. 6) differ from pH 7 removals (Fig. 5) for the same conditions (PFBA on R: 87.5 vs 78 %)."
+B007,decision,"Freundlich n > 1 in qe = KF Ce^(1/n) -> exponent 0.43-0.62, plausible; refit from Fig. 4 points preferred by the pipeline."
+B007,to_digitise,"Fig. 4 isotherms and Figs 5-7, 9 were read by eye; re-digitise with WebPlotDigitizer."
+B0012,duplicate_material,DF900 and Commercial overlap with S007; give them a shared adsorbent_uid before grouped CV by adsorbent.
+B0013,excluded,"PFBA/PFPrS and precursors: F300 20-d Kd (Table S7) not entered (kinetic, not equilibrium)."
+B0014,inconsistency,Kinetic qe exceeds the mass-balance maximum for the stated C0 and dose; isotherm parameters retained with q_controls = 0.
+B0014,to_digitise,"Fig. 3 isotherm points (needed for Ce range) and Fig. 4a pH series (BC700, pH 3-10)."
+B0019,caution,"Removals are non-monotonic with C0 (e.g. 98 % at 0.125 and 0.75 mg/L, 90 % at 0.5 mg/L)."
+B0023,caution,"PFBS fit (KF 6.19, n 1.27) implies ~84 % removal at 100 ug/L and 1.5 g/L, but the text reports 26-39 % - isotherm dose probably differs; keep flagged."
+B0025,to_digitise,"Fig. 3: Ca2+ 26 mg/L, Mg2+ 12 mg/L and EfOM effects on PFOS removal (SCGKOH)."
+B0026,request_data,"Ask authors / re-download SI for Table S5 (Langmuir KL, Freundlich KF/n by matrix)."
+B0046,caution,SI Table S8 isotherm parameters NOT entered: Langmuir and Freundlich fits contradict each other and the measured 100 ug/L removals (Table S6); KL spans 0.002-149 L/ug. Kd from Table S6 single points only; 100 % removals are censored (Kd lower bound).
+B0046,to_digitise,Fig. 3a/4: pH 3-11 and 10 mM Ca2+/Mg2+/CO3/SO4/Zn2+/HA effects at 100 ug/L; Fig. S4: BBC vs Zn-BBC removal; river and lake water removal.
+B0047,caution,PFBA in the 5-PFAS mixture gave a negative Kd (not recorded): competitive displacement or analytical noise at 10 g/L.
+B0048,caution,"0.02 g/L (1 mg per flask) gives very high q (CC400, 27.6 m2/g: PFOA qe 496 mg/g, PFBA 182 mg/g); weighing error on 1 mg is large. Keep, but check as an outlier in leave-one-study-out."
+B0048,to_digitise,"Fig. 1 screening logKd of 9 biochars (bone meal, alfalfa, corncob, corn stalk, peanut shell, pine nutshell; PFOA 50 mg/L, 1 g/L); Fig. 3d pHpzc of CC400/KCC850; Fig. 8 pH, HA and ion effects."
+B0049,caution,"Mass balance fails: Table S6 reports PFOA qe 541.5 mg/g at C0 50 mg/L and 0.15 g/L (max possible 333 mg/g), and Langmuir qe,cal 2.6 mmol/g exceeds the kinetic C0. pH 3 only. Recommend sensitivity analysis excluding B0049."
+B0050,to_digitise,Fig. 2a done in batch9. Remaining: Fig. 5a anion effects; Fig. 3a pH 4-9 for C34%b; Fig. S4 at 5 mg/L.
+B0050,request_data,Ask authors for the isotherm dose and the Fig. 2a removal table.
+B0052,snowball,"Refs [38],[39] of B0052 used the same Miscanthus BC400/BC700 - check for PFBA/PFBS data."
+B0053,to_digitise,"Fig. S8: PFBA removal by BC700, P-BC (0.5-2 KH2PO4, 500-900 C), PPy@BC; Fig. 3 13-PFAS removal at 10 ug/L."
+B0054,caution,SI Table S4 isotherm parameters NOT entered (inconsistent with the reported >95 % removal); only lower-bound points. Digitising Fig. 2 would give per-PFAS removals (still mostly >95 %).
+B0054,to_digitise,"Fig. 4: pH 3-11, ions, HA; Fig. 2: L-BC vs M-L-BC removal at 100 ug/L; lake/river water."
+B0055,to_digitise,PRIORITY (chain length): Fig. 4b removal of C3-C12 PFCAs (PFPrA to PFDoDA; done in batch9) on HMB900-2.4 at 50 ug/L; Fig. 3d isotherm points; Fig. 4d qe vs micropore area for 7 HMB samples.
+B0056,to_digitise,"LOW PRIORITY: Fig. 1 log Kd of 17 PFAS on 5 biochars. Short-chain biochar values sit near log Kd 0 (<1 % removal at L/S 400), i.e. below what the design can resolve; useful only as upper bounds. No biochar descriptors."
+B0058,request_data,"SI needed (Table S2 Sips parameters; Fig. 4 isotherm points). Sips is not pipeline-usable: digitise Fig. 4 points (PFBA, PFBS, HFPO-DA, PFOA, PFOS, 6:2 FTS on Zn Char, unmodified char, GAC) instead."
+B0059,to_digitise,"PRIORITY (H2 + chain length): Fig. S3 log Kd (L/g) for 12 PFAS on BC400 and BC700 at measured pH 6.5 (pzc 8.8/10.0); short-chain PFBA, PFPeA, PFBS, PFPeS."
+B0060,caution,"Short-chain removal is ~50 % for every sorbent and barely changes between 4 and 20 g/L (BC400 PFBA 53.27 vs 53.29 %; HNT clay 55.5 %), which is inconsistent with partitioning (Kd would fall 5-fold). No blanks reported. Use with a study random effect; run sensitivity analysis without B0060."
+B0061,to_digitise,"PRIORITY (H2): Fig. 3 PFOA/PFBA adsorption on AF300-AF900 at pH 3, 5, 7, 9 (only AF900 has a pzc)."
+B0062,to_digitise,Fig. 6 sorption/desorption isotherms (2-3500 ug/L) for 10 PFAS; Freundlich KF/n in figure only.
+B0063,caution,"HPB900: >99.73 % removal at 0.4 g/L implies Kd >= 920 L/g, but kinetic qe at 0.1 g/L gives ~190 L/g; HPB700 is consistent between the two (2.5 vs 2.7 L/g)."
+B0063,to_digitise,Fig. 3a pH 3-11 (H2: pzc 3.15/3.31); Fig. 2 isotherm points; Text S4 PB400-600 data.
+B0065,to_digitise,Fig. 1: removal by BC-SS550/BC-SS700 at 10 mg/L; Fig. S? pH 4-9.
+B0067,to_digitise,Fig. 5 isotherm points (PFHxA and GenX short-chain; PW and DS) - would replace the unusable SI Table S4 fits.
+B0068,caution,PFBA capacity (Qm 198 mg/g) is close to PFOS (370 mg/g) on a 167 m2/g composite - plausible for anion exchange but high; pH unknown.
+B0069,to_digitise,"Fig. 4/5: pH 3-11, HA, anions and NaCl effects (4 PFAAs at 1 mg/L, 0.4 g/L)."
+B0070,caution,Vmicro reported to 2 dp only (many 0.00); FeCl3-treated chars have 36-46 % ash.
+B0072,to_digitise,"LOW PRIORITY: Fig. 3B Kd (L/m2) for PFOS/PFBS/PFOA on BC and BC@MIP variants, 100 mg/L."
+B0073,to_digitise,"Fig. 9a/b: % adsorption of PFOS, PFOA, PFHxS, PFBS, PFPeS, PFHpS, PFDoA-PFTeDA on BSBC-600 and BMBC-600 in two contaminated waters (dose: check Section 2)."
+B0074,caution,100 g/L dose: removal >99 % for most long-chain PFAS (censored); Kd resolvable mainly for short-chain. Negative removals (BC-I PFBA/PFPeA) dropped. Stormwater chemistry unknown.
+B0074,request_data,"Ask for stormwater pH, DOC, Ca/Mg and the biochars' pyrolysis temperature."
+B0153,caution,"PFOS Langmuir qm 286 mg/g with KL 0.001 L/ug is poorly constrained (C0 max 15 mg/L). Text abstract quotes Freundlich KF 11,172 vs 11,251 in Table 4."
+B0153,to_digitise,Fig. 2b: CGAC vs commercial coconut (CNAC) and bamboo (BBAC) AC at 200 ug/L; pH and Ca/Mg/HA effects (Fig. 5).
+B0050,digitised,Fig. 2a: 57 removal values added (3 text values not repeated); CP11/CP12 PFBA bars < 1 % entered as upper bounds; >= 99.5 % as lower bounds.
+B0059,caution,Long-chain PFSAs on BC700 (log Kd up to 4.3 L/g) imply Ce far below any MQL at 0.167 g/L - the linear Kd is extrapolated there; short-chain values are unaffected.
+B0061,digitised,"Fig. 3: 34 values added (AF300-AF900, pH 3-9); bar-top read ~0.002 mg/g low vs text."
+B0063,digitised,Fig. 3a (15) and 3b (13) removal values; >= 99.5 % as lower bounds.
+B0067,digitised,"Fig. 5 points entered for GenX (PW, DS), PFHxA-PW, PFOA-DS, PFDA-PW, PFTeDA (PW, DS). Not entered: PFOS (both; qe needs dose 0.15 g/L, below the 0.6 g/L minimum), PFOA-PW (implied 0.3 g/L), PFHxA-DS and PFDA-DS (identical Ce values 1134/1252/2624/5659 ug/L in both panels - probable copy)."
+B0067,caution,Methods state C0 10 mg/L for isotherms; the batch-8 note citing 0.5-40 mg/L refers to the kinetic/other tests.
+B0055,digitised,"Fig. 4b: n in CnF2n+1COOH = 2-11 is C3 (PFPrA) to C12 (PFDoDA), not TFA."
+B0058,si_checked,"SI received: Table S2 Sips fits only (qmax mg/g, KS ~1e-7-1e-4, Ce unit not given). With Ce in ug/L uptake is ~0; with ng/L GAC PFOS removes more than dosed at 5 ug/L. Not entered. Next step: digitise main-text Fig. 4 isotherm points."
+B0076,caution,Fe3O4/BC PFOS at 500/1000 ug/L: Table S2 qexp (189/283 ug/g) vs mass balance (170/331) differ by up to 17 %; mass balance used.
+B0078,not_entered,"CWC-600: isotherm with <=3 valid points (Cw > Ci), excluded by the authors."
+B0078,not_entered,"WT-600: isotherm with <=3 valid points (Cw > Ci), excluded by the authors."
+B0078,not_entered,"GW-MAP: isotherm with <=3 valid points (Cw > Ci), excluded by the authors."
+B0081,caution,Switchgrass-0 has the same BET/DFT surface areas as Soy straw-0 (19.5/29.9 m2/g) and the same zeta potential as Willow-0 (-25.1 mV); values entered as reported.
+B0086,caution,"ZCB PFBA 96.5 % at 10 mg/L and 0.05 g/L implies q 193 mg/g and log Kd ~5.7 - exceptional for PFBA; analytical method (fluorescence) unvalidated for PFBA. Keep, but flag for sensitivity."
+B0085,caution,"Fig. 8b dose not stated; if it differs from 0.02 g/L, log Kd shifts by log(0.02/dose). PFOA q at 10 mg/L (132.64 mg/g) matches the Freundlich fit (138 mg/g at Ce 7.35 mg/L)."
+B0087,caution,CNT: Table 3 q (32.84 mg/g) vs mass balance from C_t (34.15 mg/g) differ by 4 %; mass balance used. Final pH spans 2.9-10.7 at the same pH0.
+B0090,caution,Fig. 5e PFOA bars agree with Fig. 5a (88/76/67 %). AC-HCl PFOA and AC PFBS bars overlap the legend; read from the bar edges below it (+/-1.5 %).
+B0095,caution,SI Table S2: q for the 1:4 and 1:1 designer chars and the AC (1.23-1.24 mg/g) is 98-99 % of the 1.25 mg/g maximum - entered as >=98 % removal.
+B0098,caution,"Fe@MBC Freundlich (KF 132, 1/n 0.18) implies near-complete removal at C0 1 mg/L; the low-Ce end is floored at an assumed HPLC LOQ of 0.05 mg/L."
+B0111,caution,"PFOS Cs on the 1000 C char at Ceq 10 ug/L is given as 1010.8 ug/g (Section 3.2, = Table A2 fit) and 649.0 ug/g (Section 3.3); the mixture value is 384.9 ug/g. Mixture Cs points are model-interpolated, not measured."
+B0156,caution,"30-min isotherm equilibration: the kinetic data show 4 PFAAs at equilibrium within 0.5 h but the others slower (PSO), so short-chain Kd may be slightly underestimated."
+B0191,caution,"PFOS kinetic Qe (23.94 mg/g at 4.80 mg/L, 0.2 g/L) is 99.75 % of the mass-balance maximum - entered as >=99.5 % removal."
+B0104,caution,Removals at 2 g/L biochar are low and erratic (e.g. PFBA 23 % but PFHxA 4.5 % at 0.02 uM); treat B0104 biochar Kd as noisy.
+B0117,caution,Table 2 Langmuir KL labelled 'min-1' (interpreted as L/mg).
+B0128,caution,Fig. 1b low bars (<10 %) carry ~+/-1 % digitising error; log Kd of those rows +/-0.1-0.2.

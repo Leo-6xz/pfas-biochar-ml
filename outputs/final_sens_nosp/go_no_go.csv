@@ -1,0 +1,8 @@
+analysis,rows_all,rows_short,studies_short,go
+response: log Kd at ref Ce,1564,680,46,True
+H1 micropore vs BET,550,225,17,True
+H2 surface charge,509,206,14,True
+H3 divalent cations,1135,458,36,True
+H3b DOC,1220,500,38,True
+H4 modification,1564,680,46,True
+within-study contrasts,1564,680,46,True

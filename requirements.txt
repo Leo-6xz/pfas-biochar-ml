@@ -1,0 +1,12 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.6
+xgboost>=2.0
+lightgbm>=4.0
+shap>=0.45
+statsmodels>=0.14
+matplotlib>=3.8
+openpyxl>=3.1
+pytest>=8
+# Versions used for the published analysis: scikit-learn 1.9, xgboost 3.4, lightgbm 4.7, shap 0.54, statsmodels 0.15

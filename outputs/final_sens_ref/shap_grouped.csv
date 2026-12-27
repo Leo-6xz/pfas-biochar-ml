@@ -1,0 +1,9 @@
+,mean_abs_grouped_shap
+porosity,0.4002683
+process,0.33940047
+pfas_molecular,0.20472291
+water_chemistry,0.13351573
+modification,0.07702788
+surface_chemistry,0.069367476
+surface_charge,0.045833714
+preparation,0.028157342

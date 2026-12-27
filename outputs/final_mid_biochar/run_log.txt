@@ -1,0 +1,121 @@
+[1] tables: studies=211, adsorbents=598, experiments=2196, isotherms=787, points=2414 | schema problems: 0
+[2] Kd derivation methods: {'single_point': 1208, nan: 263, 'isotherm_reported': 188, 'isotherm_reported_linear': 143, 'isotherm_reported_langmuir': 111, 'isotherm_fit': 75}
+    pooled Freundlich exponent by chain class: {'long': 0.542, 'short': 0.49}
+    scope=biochar: 1822 experiments in 102 studies
+[3] go/no-go (short-chain complete cases):
+                  analysis  rows_all  rows_short  studies_short   go
+response: log Kd at ref Ce      1564         680             46 True
+       H1 micropore vs BET       550         225             17 True
+         H2 surface charge       509         206             14 True
+       H3 divalent cations      1135         458             36 True
+                   H3b DOC      1220         500             38 True
+           H4 modification      1564         680             46 True
+    within-study contrasts      1564         680             46 True
+    ref0 Ce=0.2: 1061 non-extrapolated rows (483 short-chain)
+    ref1 Ce=0.005: 683 non-extrapolated rows (303 short-chain)
+[4] modelling rows=1562  studies=94  short=680  features=42
+[5] cross-validation (RMSE per fold)
+  random       fold0                  n_test= 313  dummy=1.195  ridge=0.637  rf=0.395  xgb=0.339  lgbm=0.361
+  random       fold1                  n_test= 313  dummy=1.298  ridge=0.867  rf=0.442  xgb=0.370  lgbm=0.328
+  random       fold2                  n_test= 312  dummy=1.343  ridge=0.911  rf=0.434  xgb=0.621  lgbm=0.482
+  random       fold3                  n_test= 312  dummy=1.262  ridge=0.832  rf=0.408  xgb=0.306  lgbm=0.358
+  random       fold4                  n_test= 312  dummy=1.296  ridge=0.637  rf=0.470  xgb=0.400  lgbm=0.394
+  group_study  fold0                  n_test= 313  dummy=0.577  ridge=0.832  rf=0.414  xgb=0.511  lgbm=0.493
+  group_study  fold1                  n_test= 313  dummy=1.710  ridge=1.044  rf=0.904  xgb=0.962  lgbm=1.044
+  group_study  fold2                  n_test= 312  dummy=1.248  ridge=0.971  rf=0.656  xgb=0.747  lgbm=0.670
+  group_study  fold3                  n_test= 312  dummy=1.401  ridge=1.030  rf=0.719  xgb=0.736  lgbm=0.693
+  group_study  fold4                  n_test= 312  dummy=1.207  ridge=1.054  rf=0.914  xgb=0.925  lgbm=0.894
+  lopo         6:2 FTS                n_test=  29  dummy=1.462  ridge=0.682  rf=0.455  xgb=0.580  lgbm=0.314
+  lopo         HFPO-DA                n_test= 115  dummy=0.995  ridge=0.714  rf=0.397  xgb=0.398  lgbm=0.346
+  lopo         PFBA                   n_test= 198  dummy=1.354  ridge=0.680  rf=0.687  xgb=0.522  lgbm=0.521
+  lopo         PFBS                   n_test= 160  dummy=1.468  ridge=0.654  rf=0.526  xgb=0.478  lgbm=0.492
+  lopo         PFDA                   n_test=  24  dummy=1.372  ridge=0.755  rf=0.342  xgb=0.253  lgbm=0.263
+  lopo         PFDoDA                 n_test=  16  dummy=1.287  ridge=0.687  rf=0.673  xgb=0.795  lgbm=0.633
+  lopo         PFHpA                  n_test=  34  dummy=1.988  ridge=0.599  rf=0.325  xgb=0.561  lgbm=0.222
+  lopo         PFHpS                  n_test=  10  dummy=1.165  ridge=0.938  rf=0.816  xgb=0.842  lgbm=0.658
+  lopo         PFHxA                  n_test=  52  dummy=1.757  ridge=0.520  rf=0.349  xgb=0.288  lgbm=0.241
+  lopo         PFHxS                  n_test=  67  dummy=1.776  ridge=0.926  rf=0.467  xgb=0.422  lgbm=0.381
+  lopo         PFNA                   n_test=  38  dummy=1.520  ridge=0.728  rf=0.323  xgb=0.289  lgbm=0.304
+  lopo         PFOA                   n_test= 384  dummy=1.032  ridge=0.749  rf=0.554  xgb=0.515  lgbm=0.534
+  lopo         PFOS                   n_test= 295  dummy=0.979  ridge=0.792  rf=0.527  xgb=0.558  lgbm=0.522
+  lopo         PFPeA                  n_test= 101  dummy=1.523  ridge=0.580  rf=0.552  xgb=0.496  lgbm=0.543
+  lopo         PFPeS                  n_test=  17  dummy=1.456  ridge=0.747  rf=0.290  xgb=0.181  lgbm=0.258
+  lopo         PFUnDA                 n_test=  10  dummy=1.422  ridge=0.796  rf=0.299  xgb=0.416  lgbm=0.344
+  lomo         cationic_polymer       n_test=  10  dummy=0.764  ridge=1.031  rf=1.454  xgb=1.254  lgbm=1.101
+  lomo         chitosan_or_biopolymer n_test=  11  dummy=0.683  ridge=0.476  rf=0.530  xgb=0.458  lgbm=0.504
+  lomo         clay_or_mineral_composite n_test=  35  dummy=1.443  ridge=0.790  rf=0.532  xgb=0.460  lgbm=0.341
+  lomo         metal_oxide_fe         n_test= 164  dummy=1.098  ridge=0.702  rf=0.539  xgb=0.550  lgbm=0.560
+  lomo         metal_oxide_other      n_test=  42  dummy=0.590  ridge=0.500  rf=0.307  xgb=0.400  lgbm=0.379
+  lomo         other                  n_test=  19  dummy=1.059  ridge=0.660  rf=0.752  xgb=0.703  lgbm=0.681
+  lomo         oxidation              n_test=  16  dummy=2.109  ridge=1.394  rf=1.043  xgb=0.855  lgbm=0.835
+  temporal     train<=2026            n_test= 273  dummy=0.506  ridge=0.832  rf=0.407  xgb=0.525  lgbm=0.406
+    pooled RMSE (all rows):
+scheme  group_study   lomo   lopo  random  temporal
+model                                              
+dummy         1.283  1.144  1.281   1.280     0.506
+lgbm          0.782  0.570  0.483   0.388     0.406
+rf            0.745  0.619  0.533   0.430     0.407
+ridge         0.989  0.747  0.726   0.785     0.832
+xgb           0.793  0.589  0.500   0.422     0.525
+    pooled RMSE (short-chain rows):
+scheme  group_study   lomo   lopo  random  temporal
+model                                              
+dummy         1.425  1.233  1.431   1.421     0.752
+lgbm          0.799  0.526  0.458   0.386     0.508
+rf            0.784  0.551  0.541   0.424     0.529
+ridge         0.990  0.750  0.653   0.796     0.926
+xgb           0.801  0.549  0.469   0.412     0.591
+[6] grouped permutation importance (ΔRMSE, held-out studies)
+                   short   long
+block                          
+process            0.310  0.423
+porosity           0.149  0.104
+water_chemistry    0.023  0.039
+pfas_molecular     0.014  0.013
+modification       0.012  0.007
+preparation        0.009  0.014
+surface_charge     0.006 -0.000
+surface_chemistry  0.003  0.014
+    top SHAP interactions with n_CF:
+                  mean_abs_interaction_with_n_CF
+v_total_cm3_g                             0.0094
+log_dose                                  0.0058
+pore_diam_avg_nm                          0.0052
+log_ce_mid                                0.0036
+log_bet                                   0.0033
+ph_pzc                                    0.0028
+contact_time_h                            0.0023
+ph                                        0.0017
+ash_wt_pct                                0.0012
+pyrolysis_temp_C                          0.0010
+[7] mixed models - key interaction terms
+             hypothesis               model                                                                     term    coef  ci_low  ci_high      p    aic_ml
+    H1_micropore_vs_bet                 bet                                                                 is_short -0.5214 -0.9379  -0.1049 0.0141  745.9364
+    H1_micropore_vs_bet                 bet                                                         is_short:log_bet  0.1515  0.0227   0.2802 0.0211  745.9364
+    H1_micropore_vs_bet          micro_frac                                                                 is_short -0.0472 -0.4353   0.3409 0.8116  855.3082
+    H1_micropore_vs_bet          micro_frac                                                      is_short:micro_frac -0.0163 -0.4121   0.3794 0.9355  855.3082
+    H1_micropore_vs_bet        micro_volume                                                                 is_short -0.4093 -0.6774  -0.1411 0.0028  793.2830
+    H1_micropore_vs_bet        micro_volume                                                   is_short:v_micro_cm3_g  0.6832  0.3083   1.0582 0.0004  793.2830
+    H1_micropore_vs_bet bet_plus_micro_frac                                                                 is_short -0.4602 -0.9076  -0.0127 0.0438  740.3205
+    H1_micropore_vs_bet bet_plus_micro_frac                                                         is_short:log_bet  0.1413  0.0015   0.2811 0.0475  740.3205
+    H1_micropore_vs_bet bet_plus_micro_frac                                                      is_short:micro_frac -0.0466 -0.4365   0.3432 0.8146  740.3205
+H2_charge_short_vs_long                main                                                                 is_short  0.1652  0.0331   0.2972 0.0142  354.2334
+H2_charge_short_vs_long                main                                                    is_short:delta_ph_pzc -0.0093 -0.0399   0.0212 0.5484  354.2334
+    H3_divalent_cations      screening_only                                                                 is_short -0.0390 -0.1733   0.0953 0.5688 1926.0925
+    H3_divalent_cations       plus_divalent                                                                 is_short -0.0205 -0.1530   0.1120 0.7613 1886.6221
+    H3_divalent_cations       plus_divalent                                                    np.log1p(divalent_mM)  0.4680  0.3236   0.6124 0.0000 1886.6221
+    H3_divalent_cations       plus_divalent                                           is_short:np.log1p(divalent_mM) -0.0833 -0.1643  -0.0023 0.0439 1886.6221
+        H4_modification                main C(modification_class, Treatment('none'))[T.amine_or_quaternary_ammonium]  2.5606 -0.3372   5.4585 0.0833 1002.3415
+        H4_modification                main             C(modification_class, Treatment('none'))[T.cationic_polymer]  1.2043  0.5355   1.8732 0.0004 1002.3415
+        H4_modification                main       C(modification_class, Treatment('none'))[T.chitosan_or_biopolymer]  0.0681 -0.5305   0.6668 0.8235 1002.3415
+        H4_modification                main    C(modification_class, Treatment('none'))[T.clay_or_mineral_composite]  0.0427 -0.2558   0.3412 0.7791 1002.3415
+        H4_modification                main               C(modification_class, Treatment('none'))[T.metal_oxide_fe]  0.0366 -0.1128   0.1859 0.6314 1002.3415
+        H4_modification                main            C(modification_class, Treatment('none'))[T.metal_oxide_other]  0.0039 -0.1818   0.1896 0.9673 1002.3415
+        H4_modification                main                        C(modification_class, Treatment('none'))[T.other] -0.3928 -1.0068   0.2211 0.2098 1002.3415
+        H4_modification                main                    C(modification_class, Treatment('none'))[T.oxidation]  0.7045  0.3705   1.0385 0.0000 1002.3415
+    within-study chain sensitivity: 357 condition sets
+   predictor   n  n_studies  slope     se      p  ci_low  ci_high status
+  micro_frac 157         15 0.0319 0.1186 0.7882 -0.2006   0.2644     ok
+delta_ph_pzc 130         10 0.0105 0.0288 0.7165 -0.0460   0.0670     ok
+ divalent_mM 298         33 0.0000 0.0014 0.9983 -0.0027   0.0027     ok
+[8] done in 2125s -> outputs/final_mid_biochar

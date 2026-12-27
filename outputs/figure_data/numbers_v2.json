@@ -1,0 +1,110 @@
+{
+ "lobo": {
+  "dummy|all": 1.28,
+  "dummy|short": 1.43,
+  "ridge|all": 0.77,
+  "ridge|short": 0.76,
+  "rf|all": 0.54,
+  "rf|short": 0.54,
+  "xgb|all": 0.52,
+  "xgb|short": 0.52,
+  "lgbm|all": 0.52,
+  "lgbm|short": 0.52
+ },
+ "lobo_r2_rf": [
+  0.8,
+  0.81
+ ],
+ "lobo_cov_rf": [
+  0.97,
+  0.96
+ ],
+ "parity_Long-chain": {
+  "n": 882,
+  "rmse": 0.71,
+  "r2": 0.61,
+  "cov": 0.94,
+  "median_hw": 1.36
+ },
+ "parity_Short-chain": {
+  "n": 680,
+  "rmse": 0.78,
+  "r2": 0.61,
+  "cov": 0.9,
+  "median_hw": 1.36
+ },
+ "shap_block_by_chain": {
+  "short": {
+   "process": 0.5120000243186951,
+   "porosity": 0.3269999921321869,
+   "pfas_molecular": 0.3449999988079071,
+   "water_chemistry": 0.16899999976158142,
+   "surface_chemistry": 0.05400000140070915,
+   "surface_charge": 0.04899999871850014,
+   "preparation": 0.04100000113248825,
+   "modification": 0.04500000178813934
+  },
+  "long": {
+   "process": 0.5239999890327454,
+   "porosity": 0.2630000114440918,
+   "pfas_molecular": 0.13899999856948853,
+   "water_chemistry": 0.15199999511241913,
+   "surface_chemistry": 0.05900000035762787,
+   "surface_charge": 0.03700000047683716,
+   "preparation": 0.03999999910593033,
+   "modification": 0.03999999910593033
+  }
+ },
+ "shap_int": {
+  "v_total_cm3_g": 0.0094,
+  "log_dose": 0.0058,
+  "pore_diam_avg_nm": 0.0052,
+  "log_ce_mid": 0.0036,
+  "log_bet": 0.0033,
+  "ph_pzc": 0.0028,
+  "contact_time_h": 0.0023,
+  "ph": 0.0017
+ },
+ "ale_micro_frac_short": {
+  "range": 0.145,
+  "first": 0.1,
+  "last": -0.045,
+  "xmin": 0.0,
+  "xmax": 1.0
+ },
+ "ale_micro_frac_long": {
+  "range": 0.195,
+  "first": 0.14,
+  "last": -0.055,
+  "xmin": 0.0,
+  "xmax": 1.0
+ },
+ "ale_delta_ph_pzc_short": {
+  "range": 0.119,
+  "first": 0.069,
+  "last": -0.05,
+  "xmin": -3.5,
+  "xmax": 7.85
+ },
+ "ale_delta_ph_pzc_long": {
+  "range": 0.127,
+  "first": 0.092,
+  "last": -0.034,
+  "xmin": -5.4,
+  "xmax": 5.95
+ },
+ "ale_divalent_mM_short": {
+  "range": 0.065,
+  "first": 0.026,
+  "last": -0.04,
+  "xmin": 0.0,
+  "xmax": 50.0
+ },
+ "ale_divalent_mM_long": {
+  "range": 0.059,
+  "first": 0.028,
+  "last": -0.031,
+  "xmin": 0.0,
+  "xmax": 101.295
+ }
+}
